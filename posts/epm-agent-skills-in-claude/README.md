@@ -1,6 +1,12 @@
 # Oracle EPM Agent Skills in Claude
 
-Companion files for [Oracle EPM Agent Skills in Claude: install, auth, and the 200-file limit](https://epmnerd.com/blog/epm-agent-skills-in-claude).
+Companion files for the series:
+
+1. [Install, auth, and the 200-file limit](https://epmnerd.com/blog/epm-agent-skills-in-claude)
+2. [Reads, writes, and approvals](https://epmnerd.com/blog/epm-agent-skills-in-claude-examples)
+3. [Platform Data Exploration](https://epmnerd.com/blog/epm-agent-skills-data-exploration) → [`epm-agent-skills-data-exploration/`](epm-agent-skills-data-exploration/)
+
+Part 1 files:
 
 ## split_for_claude.py
 
